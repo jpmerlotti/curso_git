@@ -1,0 +1,1 @@
+console.log("Esse uma grande função JAVA ESCRIPTO");
